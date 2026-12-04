@@ -5,7 +5,7 @@
 This repository is the public record of that log. Every hour, the workflow here:
 
 1. fetches the log from Orbit,
-2. recomputes its fingerprint (Merkle root) on GitHub's machines,
+2. recomputes its seal (Merkle root) on GitHub's machines,
 3. checks that the log only ever grew and nothing earlier changed,
 4. records the result in `latest.json` and `heads.jsonl`.
 
